@@ -29,7 +29,7 @@ No new device needs pairing on Satellite. Your receiving actions use the apps/de
 
 ## Let Controller connect
 
-On the sending Homey, install Homesh Controller and add **Homey (Satellite)**. Select this receiving Homey and enter the PIN shown here. For the exact sending journey, see Controller setup (in the paired app Wiki) and the paired device reference (in the paired app Wiki).
+On the sending Homey, install Homesh Controller and add **Homey (Satellite)**. Select this receiving Homey and enter the PIN shown here. For the exact sending journey, see [Controller setup](https://github.com/Qluster-IT/nl.qluster-it.HomeshController/wiki/Getting-Started) and [the paired device reference](https://github.com/Qluster-IT/nl.qluster-it.HomeshController/wiki/Device-Satellite).
 
 ## Check the result
 

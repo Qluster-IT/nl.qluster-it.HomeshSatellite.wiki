@@ -7,7 +7,7 @@
 
 ## Start with the small test
 
-[Receive your first event](Examples-Receive-Event) and build the sending Flow (in the paired app Wiki). Confirm one changed text value arrives before adding device actions.
+[Receive your first event](Examples-Receive-Event) and [build the sending Flow](https://github.com/Qluster-IT/nl.qluster-it.HomeshController/wiki/Examples-Send-Event). Confirm one changed text value arrives before adding device actions.
 
 ## Control a local lamp remotely
 
