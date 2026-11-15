@@ -1,15 +1,22 @@
-**Homesh Satellite**
+## Homesh Satellite
 
 - [Home](Home)
-- [Setup](Getting-Started)
-- [Compatibility](Compatibility)
-- [Devices](Devices)
-- [App Settings](App-Settings)
+- [Getting started](Getting-Started)
+- [App settings](App-Settings)
 - [Flows](Flows)
-  - [Triggers](Flows-Triggers)
+    - [Triggers](Flows-Triggers)
 - [Examples](Examples)
-- [Features](Features-and-Limitations)
+    - [Receive your first event](Examples-Receive-Event)
 - [Troubleshooting](Troubleshooting)
-- [Privacy](Security-and-Privacy)
+
+## Guides
+
+- [Compatibility](Compatibility)
+- [Features and limits](Features-and-Limitations)
+- [Security and privacy](Security-and-Privacy)
 - [Protocol](Protocol)
 - [Sources](Community-and-Sources)
+
+## Integrations
+
+- [Homesh Controller](App-Homesh-Controller)
