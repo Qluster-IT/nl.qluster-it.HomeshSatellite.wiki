@@ -1,0 +1,15 @@
+**Homesh Satellite**
+
+- [Home](Home)
+- [Setup](Getting-Started)
+- [Compatibility](Compatibility)
+- [Devices](Devices)
+- [App Settings](App-Settings)
+- [Flows](Flows)
+  - [Triggers](Flows-Triggers)
+- [Examples](Examples)
+- [Features](Features-and-Limitations)
+- [Troubleshooting](Troubleshooting)
+- [Privacy](Security-and-Privacy)
+- [Protocol](Protocol)
+- [Sources](Community-and-Sources)
